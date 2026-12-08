@@ -112,4 +112,13 @@ ALL CHECKS PASSED (20/20)
 
 **Your answer:**
 
-<!-- replace this line with your answer -->
+```
+Akhtam@AkhtamSultonov:~/devops-lab-aws-vpc-three-tier$ 
+Checking account 686699774218, region us-east-1, handle akhtam
+PASS  no VPC tagged student=akhtam
+PASS  no NAT Gateway tagged student=akhtam (it bills every hour)
+PASS  no Elastic IP tagged student=akhtam
+PASS  no internet gateway, subnet or security group tagged student=akhtam
+
+TEARDOWN VERIFIED (4/4) in account 686699774218
+```
