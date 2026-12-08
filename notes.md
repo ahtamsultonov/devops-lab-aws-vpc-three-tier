@@ -3,18 +3,18 @@
 ## 1. VPC
 - Name: audit-vpc
 - CIDR: 10.30.0.0/16
-- Region: eu-central-1 (Frankfurt)
-- Availability Zones: eu-central-1a, eu-central-1b
+- Region: us-east-1 (N. Virginia)
+- Availability Zones: us-east-1a, us-east-1b
 
 ## 2. Subnet layout
 | Subnet | CIDR          | Availability Zone | Tier |
 |  ---   |  ---          |      ---          | ---  |
-| web-a  | 10.30.1.0/24  | eu-central-1a     | web  |
-| web-b  | 10.30.2.0/24  | eu-central-1b     | web  |
-| app-a  | 10.30.11.0/24 | eu-central-1a     | app  |
-| app-b  | 10.30.12.0/24 | eu-central-1b     | app  |
-| data-a | 10.30.21.0/24 | eu-central-1a     | data |
-| data-b | 10.30.22.0/24 | eu-central-1b     | data |
+| web-a  | 10.30.1.0/24  | us-east-1a        | web  |
+| web-b  | 10.30.2.0/24  | us-east-1b        | web  |
+| app-a  | 10.30.11.0/24 | us-east-1a        | app  |
+| app-b  | 10.30.12.0/24 | us-east-1b        | app  |
+| data-a | 10.30.21.0/24 | us-east-1a        | data |
+| data-b | 10.30.22.0/24 | us-east-1b        | data |
 
 ## 3. Public and private subnets
 - Public: web-a, web-b
