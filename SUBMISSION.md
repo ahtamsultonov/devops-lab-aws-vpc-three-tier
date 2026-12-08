@@ -1,6 +1,6 @@
 # Submission
 
-Fork URL: <!-- paste the URL of your fork here -->
+Fork URL: https://github.com/ahtamsultonov/devops-lab-aws-vpc-three-tier 
 
 ## Files to commit
 
